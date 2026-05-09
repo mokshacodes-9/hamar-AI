@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>हमार AI — Intelligent Business Systems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Hind:wght@300;400;500;600&family=Noto+Sans+Devanagari:wght@300;400;600;700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Cursor Glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Particles -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-hamar">हमार</span><span class="logo-ai">AI</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="btn-cta nav-cta">Book a Call</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-container">
+      <div class="hero-left">
+        <div class="hero-badge reveal">
+          <span class="badge-dot"></span>
+          AI-Powered Business Solutions
+        </div>
+        <h1 class="hero-title reveal">
+          <span class="title-hamar">हमार</span><br/>
+          <span class="title-ai">AI</span>
+        </h1>
+        <p class="hero-subtitle reveal">
+          We build AI agents &amp; automation systems<br/>that boost businesses.
+        </p>
+        <div class="hero-typing reveal">
+          <span class="typing-prefix">Specializing in </span>
+          <span class="typing-text" id="typingText"></span>
+          <span class="typing-cursor">|</span>
+        </div>
+        <div class="hero-buttons reveal">
+          <a href="#services" class="btn-primary">Explore Services</a>
+          <a href="#contact" class="btn-secondary">Contact Us</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="founder-wrapper reveal">
+          <div class="founder-glow"></div>
+          <div class="founder-image-wrap">
+            <div class="founder-placeholder">
+              <div class="founder-silhouette">
+                <svg viewBox="0 0 200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="100" cy="70" r="45" fill="url(#grad1)" opacity="0.9"/>
+                  <path d="M20 280 Q20 180 100 175 Q180 180 180 280Z" fill="url(#grad1)" opacity="0.85"/>
+                  <defs>
+                    <linearGradient id="grad1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#667eea"/>
+                      <stop offset="100%" stop-color="#764ba2"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+                <div class="ai-orbit">
+                  <div class="orbit-ring ring-1"></div>
+                  <div class="orbit-ring ring-2"></div>
+                  <div class="orbit-dot dot-1"></div>
+                  <div class="orbit-dot dot-2"></div>
+                  <div class="orbit-dot dot-3"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="founder-card glass-card">
+            <div class="founder-info">
+              <div class="founder-avatar">PK</div>
+              <div>
+                <div class="founder-name">Prince Kaushik</div>
+                <div class="founder-role">Founder • Hamar AI</div>
+              </div>
+            </div>
+            <div class="founder-tag">
+              <span class="tag-dot"></span> Available for Projects
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats-section">
+    <div class="stats-container">
+      <div class="stat-item reveal">
+        <div class="stat-number" data-target="50">0</div>
+        <div class="stat-label">Projects Delivered</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal">
+        <div class="stat-number" data-target="98">0</div>
+        <div class="stat-label">Client Satisfaction</div>
+        <div class="stat-suffix">%</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal">
+        <div class="stat-number" data-target="10">0</div>
+        <div class="stat-label">Industries Served</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal">
+        <div class="stat-number" data-target="3">0</div>
+        <div class="stat-label">Years of Innovation</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services-section" id="services">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">What We Build</span>
+        <h2 class="section-title">Our <span class="gradient-text">Services</span></h2>
+        <p class="section-desc">Cutting-edge AI solutions designed to transform how your business operates and scales.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card glass-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="url(#s1)" stroke-width="1.5"/><path d="M13 20h14M20 13v14" stroke="url(#s1)" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="s1" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#667eea"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="service-title">AI Chatbots</h3>
+          <p class="service-desc">Intelligent conversational agents that understand context, handle queries 24/7, and convert visitors into customers automatically.</p>
+          <div class="service-arrow">→</div>
+        </div>
+
+        <div class="service-card glass-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="8" y="8" width="24" height="24" rx="6" stroke="url(#s2)" stroke-width="1.5"/><path d="M15 20l4 4 6-8" stroke="url(#s2)" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="s2" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#667eea"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="service-title">WhatsApp Automation</h3>
+          <p class="service-desc">Automate customer communication, follow-ups, and lead nurturing directly on WhatsApp—the channel your customers already use.</p>
+          <div class="service-arrow">→</div>
+        </div>
+
+        <div class="service-card glass-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M10 30L20 10l10 20" stroke="url(#s3)" stroke-width="1.5" stroke-linecap="round"/><path d="M14 24h12" stroke="url(#s3)" stroke-width="1.5" stroke-linecap="round"/><defs><linearGradient id="s3" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#667eea"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="service-title">Lead Generation Systems</h3>
+          <p class="service-desc">AI-powered pipelines that capture, qualify, and score leads automatically—delivering only high-intent prospects to your sales team.</p>
+          <div class="service-arrow">→</div>
+        </div>
+
+        <div class="service-card glass-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="14" r="5" stroke="url(#s4)" stroke-width="1.5"/><circle cx="10" cy="28" r="4" stroke="url(#s4)" stroke-width="1.5"/><circle cx="30" cy="28" r="4" stroke="url(#s4)" stroke-width="1.5"/><path d="M15 17l-3 7M25 17l3 7M17 14h6" stroke="url(#s4)" stroke-width="1.5" stroke-linecap="round"/><defs><linearGradient id="s4" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#667eea"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="service-title">CRM Automation</h3>
+          <p class="service-desc">Seamlessly integrate AI into your CRM to automate data entry, follow-ups, and reporting—freeing your team to focus on closing deals.</p>
+          <div class="service-arrow">→</div>
+        </div>
+
+        <div class="service-card glass-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="8" y="14" width="24" height="16" rx="4" stroke="url(#s5)" stroke-width="1.5"/><path d="M14 14V12a6 6 0 1112 0v2" stroke="url(#s5)" stroke-width="1.5" stroke-linecap="round"/><circle cx="20" cy="22" r="3" fill="url(#s5)"/><defs><linearGradient id="s5" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#667eea"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="service-title">AI Calling Agents</h3>
+          <p class="service-desc">Voice AI agents that handle inbound and outbound calls, qualify leads, schedule appointments, and never miss a call again.</p>
+          <div class="service-arrow">→</div>
+        </div>
+
+        <div class="service-card glass-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M10 20h4l3-8 4 16 3-8h6" stroke="url(#s6)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="s6" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#667eea"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="service-title">Workflow Automation</h3>
+          <p class="service-desc">End-to-end automation of repetitive business processes—from invoice generation to employee onboarding—built to scale with you.</p>
+          <div class="service-arrow">→</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US ===== -->
+  <section class="whyus-section" id="whyus">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">The Advantage</span>
+        <h2 class="section-title">Why Choose <span class="gradient-text">हमार AI</span></h2>
+      </div>
+      <div class="whyus-grid">
+        <div class="whyus-card glass-card reveal">
+          <div class="whyus-icon">⚡</div>
+          <h3>Faster Operations</h3>
+          <p>Reduce task completion time by up to 80% with intelligent automation pipelines.</p>
+          <div class="whyus-bar"><div class="whyus-fill" data-width="80"></div></div>
+        </div>
+        <div class="whyus-card glass-card reveal">
+          <div class="whyus-icon">📈</div>
+          <h3>More Leads</h3>
+          <p>AI-driven lead systems that work 24/7, never missing an opportunity.</p>
+          <div class="whyus-bar"><div class="whyus-fill" data-width="90"></div></div>
+        </div>
+        <div class="whyus-card glass-card reveal">
+          <div class="whyus-icon">🧠</div>
+          <h3>Smart Automation</h3>
+          <p>Context-aware systems that learn and adapt to your business needs over time.</p>
+          <div class="whyus-bar"><div class="whyus-fill" data-width="75"></div></div>
+        </div>
+        <div class="whyus-card glass-card reveal">
+          <div class="whyus-icon">💰</div>
+          <h3>Reduced Costs</h3>
+          <p>Cut operational costs by replacing repetitive human effort with intelligent agents.</p>
+          <div class="whyus-bar"><div class="whyus-fill" data-width="70"></div></div>
+        </div>
+        <div class="whyus-card glass-card reveal">
+          <div class="whyus-icon">🚀</div>
+          <h3>Scalable Systems</h3>
+          <p>Infrastructure that grows with your business—from startup to enterprise scale.</p>
+          <div class="whyus-bar"><div class="whyus-fill" data-width="95"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESS ===== -->
+  <section class="process-section" id="process">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">How We Work</span>
+        <h2 class="section-title">Our <span class="gradient-text">Process</span></h2>
+        <p class="section-desc">A proven 4-step methodology to deliver AI solutions that actually work for your business.</p>
+      </div>
+      <div class="process-timeline">
+        <div class="process-line"></div>
+        <div class="process-step reveal">
+          <div class="step-number">01</div>
+          <div class="step-content glass-card">
+            <div class="step-icon">🔍</div>
+            <h3>Understand Business</h3>
+            <p>Deep-dive into your operations, pain points, and goals to design the perfect AI strategy tailored for your unique needs.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-number">02</div>
+          <div class="step-content glass-card">
+            <div class="step-icon">🏗️</div>
+            <h3>Build AI System</h3>
+            <p>Our engineers craft custom AI agents, automation pipelines, and intelligent workflows using the latest models and tools.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-number">03</div>
+          <div class="step-content glass-card">
+            <div class="step-icon">⚙️</div>
+            <h3>Train &amp; Integrate</h3>
+            <p>We train the AI on your data, integrate seamlessly with your existing tools, and ensure everything works flawlessly.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-number">04</div>
+          <div class="step-content glass-card">
+            <div class="step-icon">🚀</div>
+            <h3>Launch &amp; Scale</h3>
+            <p>Go live with confidence. We monitor, optimize, and scale your AI systems as your business grows.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="projects-section" id="projects">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Work</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-desc">Real AI systems built for real businesses—delivering measurable results.</p>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card glass-card reveal">
+          <div class="project-tag">Restaurant</div>
+          <div class="project-icon">🍽️</div>
+          <h3 class="project-title">Restaurant AI Bot</h3>
+          <p class="project-desc">Full-service AI chatbot handling reservations, menu queries, and order updates—reducing staff workload by 60%.</p>
+          <div class="project-stats">
+            <div class="pstat"><span class="pstat-num">60%</span><span class="pstat-label">Less Staff Time</span></div>
+            <div class="pstat"><span class="pstat-num">24/7</span><span class="pstat-label">Availability</span></div>
+          </div>
+        </div>
+        <div class="project-card glass-card reveal project-featured">
+          <div class="project-tag featured-tag">Real Estate</div>
+          <div class="project-icon">🏠</div>
+          <h3 class="project-title">Real Estate Lead Automation</h3>
+          <p class="project-desc">AI pipeline capturing leads from 5 sources, auto-qualifying via WhatsApp, and booking site visits without human intervention.</p>
+          <div class="project-stats">
+            <div class="pstat"><span class="pstat-num">3x</span><span class="pstat-label">More Leads</span></div>
+            <div class="pstat"><span class="pstat-num">90%</span><span class="pstat-label">Auto-Qualified</span></div>
+          </div>
+        </div>
+        <div class="project-card glass-card reveal">
+          <div class="project-tag">Fitness</div>
+          <div class="project-icon">💪</div>
+          <h3 class="project-title">Gym WhatsApp Assistant</h3>
+          <p class="project-desc">Smart assistant managing memberships, class bookings, and fitness advice—integrated directly into WhatsApp.</p>
+          <div class="project-stats">
+            <div class="pstat"><span class="pstat-num">40%</span><span class="pstat-label">Retention Boost</span></div>
+            <div class="pstat"><span class="pstat-num">500+</span><span class="pstat-label">Members Served</span></div>
+          </div>
+        </div>
+        <div class="project-card glass-card reveal">
+          <div class="project-tag">Education</div>
+          <div class="project-icon">📚</div>
+          <h3 class="project-title">Coaching AI Support</h3>
+          <p class="project-desc">AI support system handling student queries, assignments, and progress tracking for an online coaching institute.</p>
+          <div class="project-stats">
+            <div class="pstat"><span class="pstat-num">1000+</span><span class="pstat-label">Students Served</span></div>
+            <div class="pstat"><span class="pstat-num">80%</span><span class="pstat-label">Query Resolution</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">Client Love</span>
+        <h2 class="section-title">What They <span class="gradient-text">Say</span></h2>
+      </div>
+      <div class="testimonials-slider reveal">
+        <div class="testimonials-track" id="testimonialsTrack">
+
+          <div class="testimonial-card glass-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">Hamar AI completely transformed our restaurant operations. The chatbot handles 200+ queries daily without any staff involvement. Absolutely incredible results.</p>
+            <div class="testi-author">
+              <div class="testi-avatar">RG</div>
+              <div>
+                <div class="testi-name">Rahul Gupta</div>
+                <div class="testi-role">Owner, Spice Garden Restaurant</div>
+              </div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card glass-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">Our real estate lead conversion tripled in 3 months. The AI qualification system is so smart—our sales team only speaks to serious buyers now. Game-changer.</p>
+            <div class="testi-author">
+              <div class="testi-avatar">PV</div>
+              <div>
+                <div class="testi-name">Priya Verma</div>
+                <div class="testi-role">Director, Apex Properties</div>
+              </div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card glass-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">The WhatsApp automation for our gym is phenomenal. Members love it, renewals are up 40%, and we save 20 hours of staff time every week. Worth every rupee.</p>
+            <div class="testi-author">
+              <div class="testi-avatar">AK</div>
+              <div>
+                <div class="testi-name">Arjun Khanna</div>
+                <div class="testi-role">Founder, FitZone Gym</div>
+              </div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card glass-card">
+            <div class="testi-quote">"</div>
+            <p class="testi-text">Prince and his team delivered exactly what they promised—on time, within budget, and beyond expectations. Our AI support system handles 80% of student queries automatically.</p>
+            <div class="testi-author">
+              <div class="testi-avatar">SM</div>
+              <div>
+                <div class="testi-name">Sunita Mehta</div>
+                <div class="testi-role">CEO, LearnPro Academy</div>
+              </div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn">‹</button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact-section" id="contact">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">Get Started</span>
+        <h2 class="section-title">Let's Build <span class="gradient-text">Together</span></h2>
+        <p class="section-desc">Ready to transform your business with AI? Let's talk about your vision.</p>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-form glass-card reveal">
+          <h3 class="form-title">Send us a message</h3>
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="Enter your full name" class="form-input"/>
+          </div>
+          <div class="form-group">
+            <label>Business Name</label>
+            <input type="text" placeholder="Your company or business" class="form-input"/>
+          </div>
+          <div class="form-group">
+            <label>Your Requirement</label>
+            <textarea placeholder="Describe what you want to automate or build..." class="form-textarea" rows="4"></textarea>
+          </div>
+          <button class="btn-submit" id="submitBtn">
+            <span>Send Message</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+          </button>
+        </div>
+        <div class="contact-info reveal">
+          <h3>Connect Directly</h3>
+          <p>Prefer to reach out instantly? Use any of these channels and we'll respond within hours.</p>
+          <div class="contact-channels">
+            <a href="https://wa.me/919999999999" class="channel-btn whatsapp-btn" target="_blank">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp
+            </a>
+            <a href="https://instagram.com/hamarai" class="channel-btn instagram-btn" target="_blank">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              Instagram
+            </a>
+            <a href="mailto:hello@hamarai.in" class="channel-btn email-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              Email Us
+            </a>
+          </div>
+          <div class="contact-meta">
+            <div class="meta-item">
+              <span class="meta-icon">📍</span>
+              <span>India (Remote-First)</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-icon">⏱️</span>
+              <span>Response within 2 hours</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-icon">💬</span>
+              <span>Free 30-min Strategy Call</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-glow"></div>
+    <div class="footer-container">
+      <div class="footer-logo">
+        <span class="logo-hamar">हमार</span><span class="logo-ai">AI</span>
+      </div>
+      <p class="footer-copy">© 2026 हमार AI — Building Intelligent Business Systems</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
